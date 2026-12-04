@@ -17,11 +17,11 @@ const SECTION_LABELS = {
   'i': 'TRADITIONAL MIXED DISHES',
   'j': 'ARABIC SWEETS',
   'k': 'DESSERTS & PASTRIES',
-  'l': 'BEVERAGES',
-  'm': 'HONEY, JAM & ADDED SUGAR',
-  'n': 'FATS & OILS (ON BREADS)',
-  'o': 'FATS & OILS (COOKING)',
-  'p': 'CONDIMENTS',
+  'm': 'BEVERAGES',
+  'n': 'HONEY, JAM & ADDED SUGAR',
+  'r': 'FATS & OILS (ON BREADS)',
+  't': 'FATS & OILS (COOKING)',
+  'v': 'CONDIMENTS',
 };
 
 function completionPct(rows) {

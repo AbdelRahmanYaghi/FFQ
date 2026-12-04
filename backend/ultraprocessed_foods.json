@@ -319,119 +319,119 @@
         "name": "Energy bars",
         "ultraprocessed": true
     },
-    "l1": {
+    "m1": {
         "name": "Water ",
         "ultraprocessed": false
     },
-    "l2": {
+    "m2": {
         "name": "Fruit Juices, bottled",
         "ultraprocessed": true
     },
-    "l3": {
+    "m3": {
         "name": "Karak ",
         "ultraprocessed": false
     },
-    "l4": {
+    "m4": {
         "name": "Tea/ Herbal tea",
         "ultraprocessed": false
     },
-    "l5": {
+    "m5": {
         "name": "Coffee/ Turkish coffee",
         "ultraprocessed": false
     },
-    "l6": {
+    "m6": {
         "name": "Evaporated milk/ coffee creamer  ",
         "ultraprocessed": true
     },
-    "l7": {
+    "m7": {
         "name": "Arabic coffee",
         "ultraprocessed": false
     },
-    "l8": {
+    "m8": {
         "name": "Soda Regular",
         "ultraprocessed": true
     },
-    "l9": {
+    "m9": {
         "name": "Soda Diet",
         "ultraprocessed": true
     },
-    "l10": {
+    "m10": {
         "name": "Energy drink",
         "ultraprocessed": true
     },
-    "l11": {
+    "m11": {
         "name": "Diet energy drinks",
         "ultraprocessed": true
     },
-    "m1": {
+    "n1": {
         "name": "Jam",
         "ultraprocessed": false
     },
-    "m2": {
+    "n2": {
         "name": "Honey, molasses, maple syrup ",
         "ultraprocessed": false
     },
-    "m4": {
+    "n4": {
         "name": "Halwa, rahash",
         "ultraprocessed": false
     },
-    "m5": {
+    "n5": {
         "name": "Sugar (added to drinks mainly) ",
         "ultraprocessed": false
     },
-    "n1": {
+    "r1": {
         "name": "Butter/ghee (including added to rice/traditional dishes- not during cooking )",
         "ultraprocessed": false
     },
-    "n2": {
+    "r2": {
         "name": "Mayonnaise, ranch dressing, 1000 thousand islands",
         "ultraprocessed": true
     },
-    "n3": {
+    "r3": {
         "name": "Olive oil",
         "ultraprocessed": false
     },
-    "n4": {
+    "r4": {
         "name": "Tahini",
         "ultraprocessed": false
     },
-    "n5": {
+    "r5": {
         "name": "Vegetable oil (Sunflower oil, corn oil, canola oil) ",
         "ultraprocessed": false
     },
-    "n6": {
+    "r6": {
         "name": "Olives",
         "ultraprocessed": false
     },
-    "o1": {
+    "t1": {
         "name": "Butter/animal ghee",
         "ultraprocessed": false
     },
-    "o2": {
+    "t2": {
         "name": "Olive oil",
         "ultraprocessed": false
     },
-    "o3": {
+    "t3": {
         "name": "Vegetable ghee",
         "ultraprocessed": false
     },
-    "o4": {
+    "t4": {
         "name": "Vegetable oil (Sunflower oil, corn oil, canola oil)",
         "ultraprocessed": false
     },
-    "o5": {
+    "t5": {
         "name": "Cooking cream (as part of dishes)",
         "ultraprocessed": true
     },
-    "p1": {
+    "v1": {
         "name": "Ketchup, Mustard, BBQ sauce",
         "ultraprocessed": true
     },
-    "p2": {
+    "v2": {
         "name": "Salt shaker use (at the table)",
         "ultraprocessed": false
     },
-    "p3": {
+    "v3": {
         "name": "Pickles",
         "ultraprocessed": false
     }

@@ -5,7 +5,7 @@ import pandas as pd
 import os
 import io
 from typing import Optional
-from fix_deprications import fix_portion_sizes
+from fix_deprications import convert_old_id
 import json
 from pydantic import BaseModel
 import traceback
@@ -56,32 +56,17 @@ def load_or_create(uid: str) -> list[dict]:
         df = pd.read_csv(path, encoding='utf-8').fillna("")
 
         # Convert from old format to new one
+        OLD_ID_RE = re.compile(r"[0-9]+\.[0-9]+(\.[0-9]+)?")
 
         if 'food_id' not in df.columns:
             df = df.rename(columns={"id": 'food_id'})
 
-        if any(re.fullmatch(r"[0-9]+.[0-9]+(.[0-9]+)?", row['food_id']) for _, row in df.iterrows()):
+        if df['food_id'].astype(str).str.fullmatch(OLD_ID_RE.pattern).any():
             print("Detected old id format for this participant. Converting...")
-            letter = lambda n: chr(ord("a") + int(n) - 1)
-            new_ids = []
-            for _, row in df.iterrows():
-                if re.fullmatch(r"[0-9]+.[0-9]+(.[0-9]+)?", row['food_id']):
-                    parts = row['food_id'].split(".")
-                    new = letter(parts[0])            # first number -> letter
-                    if len(parts) > 1:
-                        new += parts[1]               # second number stays a number
-                    if len(parts) > 2:
-                        new += letter(parts[2])       # third number -> letter
-                    new_ids.append(new)
-                else:
-                    new_ids.append(row['food_id'])
-            
-            df['food_id'] = new_ids
-        ###
-        
-        ### Fix missing P section inputs
-        df = fix_portion_sizes(df)
-        ###
+            df['food_id'] = [
+                convert_old_id(fid) if OLD_ID_RE.fullmatch(str(fid)) else fid
+                for fid in df['food_id']
+            ]
 
         saved = {r["food_id"]: r for r in df.to_dict("records")}
         for row in base:

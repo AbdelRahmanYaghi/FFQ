@@ -1126,14 +1126,14 @@
             "1 medium energy bar": "45.00"
         }
     },
-    "l1": {
+    "m1": {
         "name": "Water ",
         "portions": {
             "1 liter of water": "1000.00",
             "A6 (water)": "270.00"
         }
     },
-    "l2": {
+    "m2": {
         "name": "Fruit Juices, bottled",
         "portions": {
             "1 regular fruit juice bottle": "240.00",
@@ -1146,7 +1146,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l3": {
+    "m3": {
         "name": "Karak ",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1158,7 +1158,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l4": {
+    "m4": {
         "name": "Tea/ Herbal tea",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1170,7 +1170,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l5": {
+    "m5": {
         "name": "Coffee/ Turkish coffee",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1182,7 +1182,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l6": {
+    "m6": {
         "name": "Evaporated milk/ coffee creamer  ",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1194,7 +1194,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l7": {
+    "m7": {
         "name": "Arabic coffee",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1206,7 +1206,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l8": {
+    "m8": {
         "name": "Soda Regular",
         "portions": {
             "Small can": "270",
@@ -1220,7 +1220,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l9": {
+    "m9": {
         "name": "Soda Diet",
         "portions": {
             "Small can": "270",
@@ -1234,7 +1234,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l10": {
+    "m10": {
         "name": "Energy drink",
         "portions": {
             "Small can": "270",
@@ -1248,7 +1248,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "l11": {
+    "m11": {
         "name": "Diet energy drinks",
         "portions": {
             "Small can": "270",
@@ -1262,7 +1262,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "m1": {
+    "n1": {
         "name": "Jam",
         "portions": {
             "A1 (Jam,Honey, syprups)": "6.62",
@@ -1270,7 +1270,7 @@
             "A3 (Jam,Honey, syprups)": "21.25"
         }
     },
-    "m2": {
+    "n2": {
         "name": "Honey, molasses, maple syrup ",
         "portions": {
             "A1 (Jam,Honey, syprups)": "6.62",
@@ -1278,7 +1278,7 @@
             "A3 (Jam,Honey, syprups)": "21.25"
         }
     },
-    "m4": {
+    "n4": {
         "name": "Halwa, rahash",
         "portions": {
             "A1 (Halawah, Rahash)": "5.20",
@@ -1286,7 +1286,7 @@
             "A3 (Halawah, Rahash)": "16.69"
         }
     },
-    "m5": {
+    "n5": {
         "name": "Sugar (added to drinks mainly) ",
         "portions": {
             "A1 (Sugar)": "4.02",
@@ -1294,7 +1294,7 @@
             "A3 (Sugar)": "12.90"
         }
     },
-    "n1": {
+    "r1": {
         "name": "Butter/ghee (including added to rice/traditional dishes- not during cooking )",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1302,7 +1302,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "n2": {
+    "r2": {
         "name": "Mayonnaise, ranch dressing, 1000 thousand islands",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1310,7 +1310,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "n3": {
+    "r3": {
         "name": "Olive oil",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1318,7 +1318,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "n4": {
+    "r4": {
         "name": "Tahini",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1326,7 +1326,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "n5": {
+    "r5": {
         "name": "Vegetable oil (Sunflower oil, corn oil, canola oil) ",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1334,13 +1334,13 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "n6": {
+    "r6": {
         "name": "Olives",
         "portions": {
             "1 Medium olive": "3.00"
         }
     },
-    "o1": {
+    "t1": {
         "name": "Butter/animal ghee",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1348,7 +1348,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "o2": {
+    "t2": {
         "name": "Olive oil",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1356,7 +1356,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "o3": {
+    "t3": {
         "name": "Vegetable ghee",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1364,7 +1364,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "o4": {
+    "t4": {
         "name": "Vegetable oil (Sunflower oil, corn oil, canola oil)",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1372,7 +1372,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "o5": {
+    "t5": {
         "name": "Cooking cream (as part of dishes)",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1380,7 +1380,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "p1": {
+    "v1": {
         "name": "Ketchup, Mustard, BBQ sauce",
         "portions": {
             "A1 (Sauces)": "4.35",
@@ -1388,13 +1388,13 @@
             "A3 (Sauces)": "13.96"
         }
     },
-    "p2": {
+    "v2": {
         "name": "Salt shaker use (at the table)",
         "portions": {
             "1 salt shake": "1.00"
         }
     },
-    "p3": {
+    "v3": {
         "name": "Pickles ",
         "portions": {
             "1 Medium cucumber": "50.00"
