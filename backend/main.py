@@ -59,12 +59,12 @@ def load_or_create(uid: str) -> list[dict]:
         if 'food_id' not in df.columns:
             df = df.rename(columns={"id": 'food_id'})
 
-        if any(re.fullmatch(r"[0-9].[0-9](.[0-9])?", row['food_id']) for _, row in df.iterrows()):
+        if any(re.fullmatch(r"[0-9]+.[0-9]+(.[0-9]+)?", row['food_id']) for _, row in df.iterrows()):
             print("Detected old id format for this participant. Converting...")
             letter = lambda n: chr(ord("a") + int(n) - 1)
             new_ids = []
             for _, row in df.iterrows():
-                if re.fullmatch(r"[0-9].[0-9](.[0-9])?", row['food_id']):
+                if re.fullmatch(r"[0-9]+.[0-9]+(.[0-9]+)?", row['food_id']):
                     parts = row['food_id'].split(".")
                     new = letter(parts[0])            # first number -> letter
                     if len(parts) > 1:
