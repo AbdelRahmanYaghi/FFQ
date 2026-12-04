@@ -34,7 +34,6 @@ def process_df_before_download(rows: list[dict]):
         else:    
             portions_per_day = round((row['number_of_portions'] * row['frequency_count']) / FREQ_MAP[row['frequency']], 3)
         row.update({"p_day": portions_per_day})
-
         grams_per_day = round(gram_per_portion * portions_per_day, 3)
         row.update({"gm_day": grams_per_day})
 
@@ -47,7 +46,6 @@ def process_df_before_download(rows: list[dict]):
                     ultraprocessed_foods_stats_sum[f'{stat_name}_day'] = current_stat
                 else:
                     ultraprocessed_foods_stats_sum[f'{stat_name}_day'] += current_stat
-
 
 def rows_to_workbook(rows: list[dict], pid: str) -> tuple[xlsxwriter.Workbook, io.BytesIO]:
 
@@ -69,7 +67,35 @@ def rows_to_workbook(rows: list[dict], pid: str) -> tuple[xlsxwriter.Workbook, i
         buf.seek(0)
         return workbook, buf
 
-    headers = ["ID"] + [i for i in rows[0] if i != "ID"]
+    COLUMN_ORDER = [
+        "ID", "food_id", "name", "portion_size_options", "section",
+        "selected_portion_size", "number_of_portions", "frequency", "frequency_count",
+        "gm_p", "p_day", "gm_day", "cal100", "cal100_day", "cal_fat", "cal_fat_day",
+        "cal_sfat", "cal_sfat_day", "pro", "pro_day", "carb", "carb_day",
+        "tot_dfib", "tot_dfib_day", "tot_sfib", "tot_sfib_day",
+        "dfib_2016", "dfib_2016_day", "sfib_2016", "sfib_2016_day",
+        "tot_sgr", "tot_sgr_day", "ad_sgr", "ad_sgr_day", "mono", "mono_day",
+        "dl", "dl_day", "other_c", "other_c_day", "fat", "fat_day",
+        "sfa", "sfa_day", "mufa", "mufa_day", "pufa", "pufa_day", "tfat", "tfat_day",
+        "chol", "chol_day", "wat", "wat_day", "vita_lu", "vita_lu_day",
+        "vita_rae", "vita_rae_day", "cart", "cart_day", "ret", "ret_day",
+        "b_cart", "b_cart_day", "thiamin", "thiamin_day", "flavin", "flavin_day",
+        "niac", "niac_day", "niac_equ", "niac_equ_day", "vitb6", "vitb6_day",
+        "vitb12", "vitb12_day", "biotin", "biotin_day", "vitc", "vitc_day",
+        "vitd_iu", "vitd_iu_day", "vitd_mcg", "vitd_mcg_day", "vite", "vite_day",
+        "vitb9", "vitb9_day", "vitb9_df", "vitb9_df_day", "vitk", "vitk_day",
+        "vitb5", "vitb5_day", "ca", "ca_day", "chrom", "chrom_day", "cu", "cu_day",
+        "flu", "flu_day", "iodine", "iodine_day", "fe", "fe_day", "mgn", "mgn_day",
+        "mn", "mn_day", "mo", "mo_day", "phos", "phos_day",
+        "potassium", "potassium_day", "se", "se_day", "na", "na_day",
+        "zinc", "zinc_day", "omg3", "omg3_day", "omg6", "omg6_day",
+        "alcohol", "alcohol_day", "caff", "caff_day", "choline", "choline_day",
+    ]
+
+    seen = {k for row in rows for k in row}
+    headers = [c for c in COLUMN_ORDER if c in seen]            # known columns, in your order
+    headers += sorted(seen - set(COLUMN_ORDER))                 # any unexpected extras, at the end
+
     for col_num, header in enumerate(headers):
         worksheet.write(0, col_num, header, bold)
         

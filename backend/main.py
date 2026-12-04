@@ -5,6 +5,7 @@ import pandas as pd
 import os
 import io
 from typing import Optional
+from fix_deprications import fix_portion_sizes
 import json
 from pydantic import BaseModel
 import traceback
@@ -76,6 +77,10 @@ def load_or_create(uid: str) -> list[dict]:
                     new_ids.append(row['food_id'])
             
             df['food_id'] = new_ids
+        ###
+        
+        ### Fix missing P section inputs
+        df = fix_portion_sizes(df)
         ###
 
         saved = {r["food_id"]: r for r in df.to_dict("records")}
