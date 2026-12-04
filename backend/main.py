@@ -11,6 +11,7 @@ import traceback
 from processes_before_download import process_df_before_download, rows_to_workbook
 import xlsxwriter
 import math
+import re
 
 app = FastAPI(title="FFQ API")
 
@@ -31,10 +32,10 @@ def build_base_rows():
     rows = []
     for food_code, food_details in FOOD_DATA.items():
         rows.append({
-            "id": food_code,
+            "food_id": food_code,
             "name": food_details['name'],
             "portion_size_options": list(food_details['portions'].keys()) + [""],
-            "section": food_code.split('.')[0],
+            "section": food_code[0],
             "selected_portion_size": "",
             "number_of_portions": 0,
             "frequency": "",
@@ -52,10 +53,35 @@ def load_or_create(uid: str) -> list[dict]:
         return base
     try:
         df = pd.read_csv(path, encoding='utf-8').fillna("")
-        saved = {r["id"]: r for r in df.to_dict("records")}
+
+        # Convert from old format to new one
+
+        if 'food_id' not in df.columns:
+            df = df.rename(columns={"id": 'food_id'})
+
+        if any(re.fullmatch(r"[0-9].[0-9](.[0-9])?", row['food_id']) for _, row in df.iterrows()):
+            print("Detected old id format for this participant. Converting...")
+            letter = lambda n: chr(ord("a") + int(n) - 1)
+            new_ids = []
+            for _, row in df.iterrows():
+                if re.fullmatch(r"[0-9].[0-9](.[0-9])?", row['food_id']):
+                    parts = row['food_id'].split(".")
+                    new = letter(parts[0])            # first number -> letter
+                    if len(parts) > 1:
+                        new += parts[1]               # second number stays a number
+                    if len(parts) > 2:
+                        new += letter(parts[2])       # third number -> letter
+                    new_ids.append(new)
+                else:
+                    new_ids.append(row['food_id'])
+            
+            df['food_id'] = new_ids
+        ###
+
+        saved = {r["food_id"]: r for r in df.to_dict("records")}
         for row in base:
-            if row["id"] in saved:
-                s = saved[row["id"]]
+            if row["food_id"] in saved:
+                s = saved[row["food_id"]]
                 if isinstance(s.get("Portion Size Options"), str):
                     row["portion_size_options"] = json.loads(s.get("Portion Size Options")) 
                 elif isinstance(s.get("Portion Size Options"), list):
@@ -72,23 +98,33 @@ def load_or_create(uid: str) -> list[dict]:
         return base
 
 def rows_to_df(rows: list[dict]) -> pd.DataFrame:
-    return pd.DataFrame([{
-        "id": r["id"],
-        "Name": r["name"],
-        "Portion Size Options": json.dumps(r["portion_size_options"], ensure_ascii=False),
-        "Section": r["section"],
-        "Selected Portion Size": r["selected_portion_size"],
-        "Number of Portions": r["number_of_portions"],
-        "Frequency": r["frequency"],
-        "Frequency Count": r["frequency_count"],
-    } for r in rows])
+    if "food_id" in rows[0]:
+        return pd.DataFrame([{
+            "food_id": r["food_id"],
+            "Name": r["name"],
+            "Portion Size Options": json.dumps(r["portion_size_options"], ensure_ascii=False),
+            "Selected Portion Size": r["selected_portion_size"],
+            "Number of Portions": r["number_of_portions"],
+            "Frequency": r["frequency"],
+            "Frequency Count": r["frequency_count"],
+        } for r in rows])
+    else:
+        return pd.DataFrame([{
+            "food_id": r["id"],
+            "Name": r["name"],
+            "Portion Size Options": json.dumps(r["portion_size_options"], ensure_ascii=False),
+            "Selected Portion Size": r["selected_portion_size"],
+            "Number of Portions": r["number_of_portions"],
+            "Frequency": r["frequency"],
+            "Frequency Count": r["frequency_count"],
+        } for r in rows])
 
 def special_rows_to_df(rows: list[dict]) -> pd.DataFrame:    
     return pd.DataFrame(rows)
 
 # ── Models ────────────────────────────────────────────────────────────────────
 class FoodRow(BaseModel):
-    id: str
+    food_id: str
     name: str
     portion_size_options: list[str]
     section: str
@@ -127,7 +163,7 @@ def delete_participant(uid: str):
 def download_participant(uid: str):
     rows = load_or_create(uid)
     process_df_before_download(rows)
-    workbook, buf = rows_to_workbook(rows)
+    workbook, buf = rows_to_workbook(rows, uid)
 
     return StreamingResponse(
         iter([buf.getvalue()]),
@@ -143,7 +179,7 @@ def get_meta():
         "food name": food_details['name'],
         "frequency_options": FREQUENCY_OPTIONS,
         "Portion Size Options": food_details['portions'],
-        "section": food_code.split('.')[0]
+        "section": food_code[0]
     } for food_code, food_details in FOOD_DATA     
     ]
 

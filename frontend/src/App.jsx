@@ -6,22 +6,22 @@ const FREQ_OPTIONS = ['', 'Per day', 'Per week', 'Per Month', 'Never'];
 
 // ── Section header labels ──────────────────────────────────────────────────
 const SECTION_LABELS = {
-  '1': 'STAPLE FOOD / CEREALS',
-  '2': 'VEGETABLES',
-  '3': 'POTATOES & PRODUCTS',
-  '4': 'FRUITS',
-  '5': 'MILK, DAIRY & ALTERNATIVES',
-  '6': 'MEAT',
-  '7': 'FISH AND SEAFOOD',
-  '8': 'NUTS, PULSES AND SEEDS',
-  '9': 'TRADITIONAL MIXED DISHES',
-  '10': 'ARABIC SWEETS',
-  '11': 'DESSERTS & PASTRIES',
-  '12': 'BEVERAGES',
-  '13': 'HONEY, JAM & ADDED SUGAR',
-  '15': 'FATS & OILS (ON BREADS)',
-  '16': 'FATS & OILS (COOKING)',
-  '17': 'CONDIMENTS',
+  'a': 'STAPLE FOOD / CEREALS',
+  'b': 'VEGETABLES',
+  'c': 'POTATOES & PRODUCTS',
+  'd': 'FRUITS',
+  'e': 'MILK, DAIRY & ALTERNATIVES',
+  'f': 'MEAT',
+  'g': 'FISH AND SEAFOOD',
+  'h': 'NUTS, PULSES AND SEEDS',
+  'i': 'TRADITIONAL MIXED DISHES',
+  'j': 'ARABIC SWEETS',
+  'k': 'DESSERTS & PASTRIES',
+  'l': 'BEVERAGES',
+  'm': 'HONEY, JAM & ADDED SUGAR',
+  'n': 'FATS & OILS (ON BREADS)',
+  'o': 'FATS & OILS (COOKING)',
+  'p': 'CONDIMENTS',
 };
 
 function completionPct(rows) {
@@ -146,7 +146,7 @@ function FoodTable({ rows, onUpdate }) {
       <table className="food-table">
         <thead>
           <tr>
-            <th className="col-id">ID</th>
+            <th className="col-id">Food ID</th>
             <th className="col-name">Food Item</th>
             <th className="col-poption">Portion Size</th>
             <th className="col-psize">Number of portions</th>
@@ -157,10 +157,10 @@ function FoodTable({ rows, onUpdate }) {
         <tbody>
           {rows.map((row, idx) => (
             <tr
-              key={row.id}
+              key={row.food_id}
               className={`food-row ${row.frequency ? 'answered' : ''}`}
             >
-              <td className="col-id mono">{row.id}</td>
+              <td className="col-id mono">{row.food_id}</td>
               <td className="col-name">{row.name}</td>
               <td className="col-poption">
                 <select
@@ -291,9 +291,9 @@ export default function App() {
 
   function handleUpdate(visibleIdx, field, value) {
     // Map visible index back to allRows index
-    const rowId = visibleRows[visibleIdx].id;
+    const rowId = visibleRows[visibleIdx].food_id;
     setAllRows(prev => {
-      const next = prev.map(r => r.id === rowId ? { ...r, [field]: value } : r);
+      const next = prev.map(r => r.food_id === rowId ? { ...r, [field]: value } : r);
       dirtyRef.current = true;
       return next;
     });

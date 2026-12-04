@@ -1,44 +1,44 @@
 {
-    "1.1": {
+    "a1": {
         "name": "White Bread: Arabic/Iranian bread/Pita or Lebanese/ baguette/Toast  ",
         "portions": {
             "1 small baguette": "30.00",
             "1 toast": "30.00",
-            "¼ Arabic bread": "30.00"
+            "\u00bc Arabic bread": "30.00"
         }
     },
-    "1.1.1": {
+    "a1a": {
         "name": "White Bread (homemade) : Arabic/Iranian bread/Pita or Lebanese/ baguette/Toast  ",
         "portions": {
             "1 small baguette": "30.00",
             "1 toast": "30.00",
-            "¼ Arabic bread": "30.00"
+            "\u00bc Arabic bread": "30.00"
         }
     },
-    "1.2": {
+    "a2": {
         "name": "Brown bread: Arabic/Iranian bread/Pita or Lebanese/ baguette/Toast  ",
         "portions": {
             "1 small baguette": "30.00",
             "1 toast": "30.00",
-            "¼ Arabic bread": "30.00"
+            "\u00bc Arabic bread": "30.00"
         }
     },
-    "1.2.1": {
+    "a2a": {
         "name": "Brown bread (Homemade) : Arabic/Iranian bread/Pita or Lebanese/ baguette/Toast  ",
         "portions": {
             "1 small baguette": "30.00",
             "1 toast": "30.00",
-            "¼ Arabic bread": "30.00"
+            "\u00bc Arabic bread": "30.00"
         }
     },
-    "1.3": {
+    "a3": {
         "name": "Chapati or Paratha",
         "portions": {
             "Small chapati": "30.00",
-            "¼ Indian paratha": "30.00"
+            "\u00bc Indian paratha": "30.00"
         }
     },
-    "1.4": {
+    "a4": {
         "name": "Other products (crackers/biscuits/ Baqsam/pretzel/kaak)",
         "portions": {
             "1 ounce of crackers": "30.00",
@@ -46,7 +46,7 @@
             "1 biscuit": "30.00"
         }
     },
-    "1.5": {
+    "a5": {
         "name": "White rice",
         "portions": {
             "1 Cup of rice": "180.00",
@@ -67,7 +67,7 @@
             "A15 (Rice)": "331.13"
         }
     },
-    "1.6": {
+    "a6": {
         "name": "Brown rice/Burghul/freekeh ",
         "portions": {
             "1 Cup of Burghul/Freekeh": "180.00",
@@ -88,7 +88,7 @@
             "A15 (Burghul/Freekeh)": "331.13"
         }
     },
-    "1.7": {
+    "a7": {
         "name": "Pasta/Noodles (Prepared at home)",
         "portions": {
             "1 Cup of Pasta/Noodles": "180.00",
@@ -109,7 +109,7 @@
             "A15 (Pasta/Noodles)": "331.13"
         }
     },
-    "1.7.1": {
+    "a7a": {
         "name": "Pasta/Noodles (Instant)",
         "portions": {
             "1 Cup of Pasta/Noodles": "180.00",
@@ -130,7 +130,7 @@
             "A15 (Pasta/Noodles)": "331.13"
         }
     },
-    "1.8": {
+    "a8": {
         "name": "Breakfast cereals (Bran flakes)/ Oats",
         "portions": {
             "A1 (Breakfast oats/Cereals)": "0.61",
@@ -151,7 +151,7 @@
             "A16 (Breakfast oats/Cereals)": "22.11"
         }
     },
-    "1.9": {
+    "a9": {
         "name": "Breakfast cereals ( sugary)",
         "portions": {
             "A1 (Breakfast Cereals, Sugary)": "0.52",
@@ -172,7 +172,7 @@
             "A16 (Breakfast Cereals, Sugary)": "18.71"
         }
     },
-    "1.10": {
+    "a10": {
         "name": "Fatayer (zaatar, cheese, spinach, meat)-baked",
         "portions": {
             "1 Small Fatayer (B3)": "47.00",
@@ -180,13 +180,13 @@
             "1 Large Fatayer (B5)": "100.00"
         }
     },
-    "1.11": {
+    "a11": {
         "name": "Sambosek, samosa, spring roll, cheese roll-fried ",
         "portions": {
             "1 small sambosek/Springroll, mozarella stick": "30.00"
         }
     },
-    "1.12": {
+    "a12": {
         "name": "Pizza (restaurants, homemade)",
         "portions": {
             "1 slice, small pizza, thin crust": "23.00",
@@ -197,7 +197,7 @@
             "1 slice, large pizza, normal Crust": "89.00"
         }
     },
-    "1.12.1": {
+    "a12a": {
         "name": "Pizza (Frozen, ready to eat)",
         "portions": {
             "1 slice, small pizza, thin crust": "23.00",
@@ -208,7 +208,7 @@
             "1 slice, large pizza, normal Crust": "89.00"
         }
     },
-    "2.1": {
+    "b1": {
         "name": "Vegetables, canned (mixed)",
         "portions": {
             "A1 (Vegetables, canned)": "3.31",
@@ -229,7 +229,7 @@
             "A16 (Vegetables, canned)": "119.07"
         }
     },
-    "2.2": {
+    "b2": {
         "name": "Vegetables, raw, cooked, frozen",
         "portions": {
             "A1 (Vegetables, raw, cooked, frozen)": "2.84",
@@ -250,7 +250,7 @@
             "A16 (Vegetables, raw, cooked, frozen)": "102.06"
         }
     },
-    "2.3": {
+    "b3": {
         "name": "Salad, green ",
         "portions": {
             "A1 (Vegetables, green)": "0.71",
@@ -271,7 +271,7 @@
             "A16 (Vegetables, green)": "25.52"
         }
     },
-    "3.1": {
+    "c1": {
         "name": "French Fries",
         "portions": {
             "A1 (French Fries)": "1.42",
@@ -292,13 +292,13 @@
             "A16 (French Fries)": "51.03"
         }
     },
-    "3.2": {
+    "c2": {
         "name": "Potato ",
         "portions": {
             "1 Medium Potato ": "286.00"
         }
     },
-    "3.3": {
+    "c3": {
         "name": "Potato chips (bag chips)- all kind of chips ",
         "portions": {
             "Potato chips / Tortilla, Extra small/ 1cup": "25.00",
@@ -308,7 +308,7 @@
             "Potato chips / Tortilla, Extra Large": "240.00"
         }
     },
-    "4.1": {
+    "d1": {
         "name": "Fresh fruits or frozen",
         "portions": {
             "1 Medium fruit, fresh/ frozen": "150.00",
@@ -316,7 +316,7 @@
             "10 pieces grapes": "84.00"
         }
     },
-    "4.2": {
+    "d2": {
         "name": "Dried fruits (dates, figs, apricot, prunes)",
         "portions": {
             "3 Pieces of Dates": "30.00",
@@ -340,7 +340,7 @@
             "A18 (dried fruits)": "178.04"
         }
     },
-    "4.3": {
+    "d3": {
         "name": "Fresh fruit juice ",
         "portions": {
             "A4 (Fresh fruit juice)": "93.56",
@@ -352,7 +352,7 @@
             "A10 (Fresh fruit juice)": "187.11"
         }
     },
-    "4.4": {
+    "d4": {
         "name": "Fruit based dessert (cocktails)",
         "portions": {
             "A1 (Fruit based dessert/ cocktails)": "5.20",
@@ -369,7 +369,7 @@
             "A15 (Fruit based dessert/ cocktails)": "498.96"
         }
     },
-    "5.1": {
+    "e1": {
         "name": "Full fat milk",
         "portions": {
             "A1 (Milk, Full fat)": "4.82",
@@ -390,7 +390,7 @@
             "A16 (Milk, Full fat)": "173.50"
         }
     },
-    "5.2": {
+    "e2": {
         "name": "Low fat milk",
         "portions": {
             "A1 (Milk, low fat)": "4.82",
@@ -411,7 +411,7 @@
             "A16 (Milk, low fat)": "173.50"
         }
     },
-    "5.3": {
+    "e3": {
         "name": "Non-dairy alternative (soya, oat, almond milk)",
         "portions": {
             "A1 (non-dairy alternative)": "4.82",
@@ -432,7 +432,7 @@
             "A16 (non-dairy alternative)": "173.50"
         }
     },
-    "5.4": {
+    "e4": {
         "name": " Yogurt (plain) (zabadi/robe)",
         "portions": {
             "I yoghurt small container": "180.00",
@@ -453,7 +453,7 @@
             "A15 (Yogurt,Plain)": "471.74"
         }
     },
-    "5.6": {
+    "e6": {
         "name": "Ayran /Laban (drinkable) ",
         "portions": {
             "1 Small bottle ayran/laban/Shaninah": "200.00",
@@ -475,7 +475,7 @@
             "A16 (Ayran/Laban/Shaninah)": "173.50"
         }
     },
-    "5.7": {
+    "e7": {
         "name": "Yogurt (flavored)",
         "portions": {
             "1 small container (yogurt, flavored)": "180.00",
@@ -496,7 +496,7 @@
             "A15 (yogurt, flavored)": "471.74"
         }
     },
-    "5.8": {
+    "e8": {
         "name": "Labneh",
         "portions": {
             "A1 (Labaneh)": "5.43",
@@ -517,19 +517,19 @@
             "A16 (Labaneh)": "195.62"
         }
     },
-    "5.9": {
+    "e9": {
         "name": "White cheese ",
         "portions": {
             "1 square (white cheese)": "30.00"
         }
     },
-    "5.10": {
+    "e10": {
         "name": "Cheese (yellow/hard and processed)",
         "portions": {
             "1square/triangular (yellow cheese/hard and processed)": "30.00"
         }
     },
-    "6.1": {
+    "f1": {
         "name": "Beef",
         "portions": {
             "B1,5 /6 (2 small cube beef)": "39.27",
@@ -544,7 +544,7 @@
             "B5, 3/4 (beef, cooked) ": "132.73"
         }
     },
-    "6.2": {
+    "f2": {
         "name": "Lamb ",
         "portions": {
             "B1,5 /6 (lamb, cooked)": "39.27",
@@ -559,7 +559,7 @@
             "B5, 3/4 (lamb, cooked)": "132.73"
         }
     },
-    "6.3": {
+    "f3": {
         "name": "Poultry",
         "portions": {
             "Chicken Breast ": "120.00",
@@ -576,7 +576,7 @@
             "B5, 3/4 (chicken, cooked)": "132.73"
         }
     },
-    "6.4": {
+    "f4": {
         "name": "Fried Chicken",
         "portions": {
             "1 piece nugget ": "18.00",
@@ -585,20 +585,20 @@
             "Fried chicken (thigh)": "100.00"
         }
     },
-    "6.5": {
+    "f5": {
         "name": "Egg ",
         "portions": {
             "1 egg": "50.00"
         }
     },
-    "6.6": {
+    "f6": {
         "name": "Burger",
         "portions": {
             "1 burger (small size, slider)": "80.00",
             "1 burger (Medium size)": "150.00"
         }
     },
-    "6.7": {
+    "f7": {
         "name": "Offal/Organ meat (liver, heart, brain, etc.)",
         "portions": {
             "A1 (Offal/Organ meat)": "5.20",
@@ -620,7 +620,7 @@
             "A17 (Offal/Organ meat)": "124.74"
         }
     },
-    "6.8": {
+    "f8": {
         "name": "Processed meat (hot dog/ salami/ mortadella)",
         "portions": {
             "1 slice turkey/mortadella (regular slice) ": "20.00",
@@ -628,7 +628,7 @@
             "1 sausage (medium size, hotdog) ": "25.00"
         }
     },
-    "7.1": {
+    "g1": {
         "name": "Fish Grilled/Boiled/Canned/Raw ",
         "portions": {
             "B1,5 /6 (Grilled/boiled/canned, cooked)": "39.27",
@@ -644,7 +644,7 @@
             "Canned Tuna/ Sardine ": "100.00"
         }
     },
-    "7.2": {
+    "g2": {
         "name": "Fish Fried ",
         "portions": {
             "B1,5 /6 (Fried fish, cooked)": "33.38",
@@ -659,43 +659,43 @@
             "B5, 3/ 4 (Fried Fish, cooked)": "112.82"
         }
     },
-    "7.3.1": {
+    "g3a": {
         "name": "Seafood-Grilled/Boiled/Canned /Raw  \" Shrimp\"",
         "portions": {
             " Seafood, fresh, Shrimp: 1 medium": "13.00"
         }
     },
-    "7.3.2": {
+    "g3b": {
         "name": "Seafood-Grilled/Boiled/Canned /Raw  \" Calamari\"",
         "portions": {
             "Seafood, fresh, Calamari: 1 medium": "18.00"
         }
     },
-    "7.3.3": {
+    "g3c": {
         "name": "Seafood-Grilled/Boiled/Canned /Raw  \" Crab\"",
         "portions": {
             "Seafood, fresh, Crab: 1 medium": "33.00"
         }
     },
-    "7.4.1": {
+    "g4a": {
         "name": "Seafood-Fried \"Shrimp\"",
         "portions": {
             " Seafood, fresh, Shrimp: 1 medium": "13.00"
         }
     },
-    "7.4.2": {
+    "g4b": {
         "name": "Seafood-Fried \"Calamari\"",
         "portions": {
             "Seafood, fresh, Calamari: 1 medium": "18.00"
         }
     },
-    "7.4.3": {
+    "g4c": {
         "name": "Seafood-Fried \"Crab\"",
         "portions": {
             "Seafood, fresh, Crab: 1 medium": "33.00"
         }
     },
-    "8.1": {
+    "h1": {
         "name": "Beans, Chickpeas, Fava Beans, Lentils ",
         "portions": {
             "A1 (Beans, Chickpeas, Fava Beans, Lentils)": "3.45",
@@ -716,7 +716,7 @@
             "A16 (Beans, Chickpeas, Fava Beans, Lentils)": "132.68"
         }
     },
-    "8.2": {
+    "h2": {
         "name": "Salted roasted/Nuts/ Seeds",
         "portions": {
             "A1 (Salted roasted/Nuts/ Seeds)": "2.36",
@@ -737,7 +737,7 @@
             "A16 (Salted roasted/Nuts/ Seeds)": "85.05"
         }
     },
-    "8.3": {
+    "h3": {
         "name": "Unsalted raw Nuts/ Seeds",
         "portions": {
             "A1 (Unsalted raw Nuts/ Seeds)": "2.36",
@@ -758,7 +758,7 @@
             "A16 (Unsalted raw Nuts/ Seeds)": "85.05"
         }
     },
-    "8.4": {
+    "h4": {
         "name": "Nut butters (peanut butter, almond butter)",
         "portions": {
             "A1 (Nut butters)": "5.20",
@@ -767,13 +767,13 @@
             "A4 (Nut butters)": "93.56"
         }
     },
-    "8.5": {
+    "h5": {
         "name": "Falafel (fried)",
         "portions": {
             "1 falafel piece": "22.50"
         }
     },
-    "9.1": {
+    "i1": {
         "name": "Al Harees/ Madhrooba",
         "portions": {
             "A1 (Al Harees/ Madhrooba)": "4.25",
@@ -794,7 +794,7 @@
             "A16 (Al Harees/ Madhrooba)": "153.09"
         }
     },
-    "9.2": {
+    "i2": {
         "name": "Thareed",
         "portions": {
             "A1 (thareed)": "3.78",
@@ -815,7 +815,7 @@
             "A16 (thareed)": "136.08"
         }
     },
-    "9.3": {
+    "i3": {
         "name": "Balaleet",
         "portions": {
             "A1 (Balaleet)": "3.54",
@@ -836,7 +836,7 @@
             "A16 (Balaleet)": "127.58"
         }
     },
-    "9.4": {
+    "i4": {
         "name": "Machboos/ Biryani/ ",
         "portions": {
             "A1 (Machboos/ biryani)": "3.54",
@@ -857,7 +857,7 @@
             "A16 (Machboos/ biryani)": "127.58"
         }
     },
-    "9.5": {
+    "i5": {
         "name": "Rice Muhammar or Baranyoosh**",
         "portions": {
             "A1 (Rice Muhammar/ Baranyoosh)": "3.54",
@@ -878,7 +878,7 @@
             "A16 (Rice Muhammar/ Baranyoosh)": "127.58"
         }
     },
-    "9.6": {
+    "i6": {
         "name": "Saloona/ Stews",
         "portions": {
             "A2 (Saloona/ Stews)": "4.73",
@@ -898,7 +898,7 @@
             "A16 (Saloona/ Stews)": "453.60"
         }
     },
-    "9.7": {
+    "i7": {
         "name": "Stuffed vegetable dishes (kossa, warak, 3inad, malfoof)",
         "portions": {
             "Zucchini/ Eggplants, cooked, 1 medium stuffed": "69.00",
@@ -919,19 +919,19 @@
             "A15 (stuffed vegetables)": "331.13"
         }
     },
-    "10.1": {
+    "j1": {
         "name": "Khanfaroosh",
         "portions": {
             "1 Piece (khanfaroosh)": "30.00"
         }
     },
-    "10.2": {
+    "j2": {
         "name": "Luqaimat",
         "portions": {
             " 1 Piece (Luqaimat)": "20.00"
         }
     },
-    "10.3.1": {
+    "j3a": {
         "name": "Muhallabiya/Rice pudding/Custard/Cream caramel (Homemade)",
         "portions": {
             "1 Medium container": "180.00",
@@ -953,7 +953,7 @@
             "A16 ( Muhallabiya,Rice pudding,..)": "170.1"
         }
     },
-    "10.3.2": {
+    "j3b": {
         "name": "Muhallabiya/Rice pudding/Custard/Cream caramel (Industrial)",
         "portions": {
             "1 Medium container": "180.00",
@@ -975,7 +975,7 @@
             "A16 ( Muhallabiya,Rice pudding,..)": "170.1"
         }
     },
-    "10.4": {
+    "j4": {
         "name": "Sago",
         "portions": {
             "A1 (Sago/Aseeda/Khabees)": "4.25",
@@ -996,7 +996,7 @@
             "A16 (Sago/Aseeda/Khabees)": "153.09"
         }
     },
-    "10.5": {
+    "j5": {
         "name": "Aseeda",
         "portions": {
             "A1 (Sago/Aseeda/Khabees)": "4.25",
@@ -1017,7 +1017,7 @@
             "A16 (Sago/Aseeda/Khabees)": "153.09"
         }
     },
-    "10.6": {
+    "j6": {
         "name": "khabees.",
         "portions": {
             "A1 (Sago/Aseeda/Khabees)": "4.25",
@@ -1038,8 +1038,8 @@
             "A16 (Sago/Aseeda/Khabees)": "153.09"
         }
     },
-    "10.7": {
-        "name": "Other Arabic sweets (kunefe/baklawa…",
+    "j7": {
+        "name": "Other Arabic sweets (kunefe/baklawa\u00e2\u20ac\u00a6",
         "portions": {
             "B1  (Arabic Sweet)": "58.90",
             "B2  (Arabic Sweet)": "132.54",
@@ -1048,7 +1048,7 @@
             "B5  (Arabic Sweet)": "265.46"
         }
     },
-    "11.1": {
+    "k1": {
         "name": "Cakes and pastries (Homemade)",
         "portions": {
             "B1,6 (Sponge cake, Plain cake, Homemade) ": "19.63",
@@ -1063,7 +1063,7 @@
             "B5,10 (cheese cakes, Cookies, Brownies) ": "298.65"
         }
     },
-    "11.1.1": {
+    "k1a": {
         "name": "Cakes and pastries (Industrial)",
         "portions": {
             "B1,6 (Sponge cake, Plain cake) ": "19.63",
@@ -1078,21 +1078,21 @@
             "B5,10 (cheese cakes, Cookies, Brownies) ": "298.65"
         }
     },
-    "11.2": {
+    "k2": {
         "name": "Croissant (Homemade)",
         "portions": {
             "1 Large croissant": "70.00",
             "1 Small croissant": "30.00"
         }
     },
-    "11.2.1": {
+    "k2a": {
         "name": "Croissant (industrial)",
         "portions": {
             "1 Large croissant": "70.00",
             "1 Small croissant": "30.00"
         }
     },
-    "11.3": {
+    "k3": {
         "name": "Chocolate ",
         "portions": {
             " B1 (Chocolate)": "25.53",
@@ -1102,38 +1102,38 @@
             " B5 (Chocolate)": "172.55"
         }
     },
-    "11.4.1": {
+    "k4a": {
         "name": "Ice cream ( stick)",
         "portions": {
             "1 stick Ice cream": "80.00"
         }
     },
-    "11.4.2": {
+    "k4b": {
         "name": "Ice cream ( scope)",
         "portions": {
             "1 scoop Ice cream": "120.00"
         }
     },
-    "11.5": {
+    "k5": {
         "name": "Doughnuts ",
         "portions": {
             "1 medium doughnut": "85.00"
         }
     },
-    "11.6": {
+    "k6": {
         "name": "Energy bars",
         "portions": {
             "1 medium energy bar": "45.00"
         }
     },
-    "12.1": {
+    "l1": {
         "name": "Water ",
         "portions": {
             "1 liter of water": "1000.00",
             "A6 (water)": "270.00"
         }
     },
-    "12.2": {
+    "l2": {
         "name": "Fruit Juices, bottled",
         "portions": {
             "1 regular fruit juice bottle": "240.00",
@@ -1146,7 +1146,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.3": {
+    "l3": {
         "name": "Karak ",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1158,7 +1158,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.4": {
+    "l4": {
         "name": "Tea/ Herbal tea",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1170,7 +1170,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.5": {
+    "l5": {
         "name": "Coffee/ Turkish coffee",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1182,7 +1182,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.6": {
+    "l6": {
         "name": "Evaporated milk/ coffee creamer  ",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1194,7 +1194,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.7": {
+    "l7": {
         "name": "Arabic coffee",
         "portions": {
             "A4 (Beverages)": "85.05",
@@ -1206,7 +1206,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.8": {
+    "l8": {
         "name": "Soda Regular",
         "portions": {
             "Small can": "270",
@@ -1220,7 +1220,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.9": {
+    "l9": {
         "name": "Soda Diet",
         "portions": {
             "Small can": "270",
@@ -1234,7 +1234,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.10": {
+    "l10": {
         "name": "Energy drink",
         "portions": {
             "Small can": "270",
@@ -1248,7 +1248,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "12.11": {
+    "l11": {
         "name": "Diet energy drinks",
         "portions": {
             "Small can": "270",
@@ -1262,7 +1262,7 @@
             "A10(Beverages)": "170.10"
         }
     },
-    "13.1": {
+    "m1": {
         "name": "Jam",
         "portions": {
             "A1 (Jam,Honey, syprups)": "6.62",
@@ -1270,7 +1270,7 @@
             "A3 (Jam,Honey, syprups)": "21.25"
         }
     },
-    "13.2": {
+    "m2": {
         "name": "Honey, molasses, maple syrup ",
         "portions": {
             "A1 (Jam,Honey, syprups)": "6.62",
@@ -1278,7 +1278,7 @@
             "A3 (Jam,Honey, syprups)": "21.25"
         }
     },
-    "13.4": {
+    "m4": {
         "name": "Halwa, rahash",
         "portions": {
             "A1 (Halawah, Rahash)": "5.20",
@@ -1286,7 +1286,7 @@
             "A3 (Halawah, Rahash)": "16.69"
         }
     },
-    "13.5": {
+    "m5": {
         "name": "Sugar (added to drinks mainly) ",
         "portions": {
             "A1 (Sugar)": "4.02",
@@ -1294,7 +1294,7 @@
             "A3 (Sugar)": "12.90"
         }
     },
-    "15.1": {
+    "n1": {
         "name": "Butter/ghee (including added to rice/traditional dishes- not during cooking )",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1302,7 +1302,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "15.2": {
+    "n2": {
         "name": "Mayonnaise, ranch dressing, 1000 thousand islands",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1310,7 +1310,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "15.3": {
+    "n3": {
         "name": "Olive oil",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1318,7 +1318,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "15.4": {
+    "n4": {
         "name": "Tahini",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1326,7 +1326,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "15.5": {
+    "n5": {
         "name": "Vegetable oil (Sunflower oil, corn oil, canola oil) ",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1334,13 +1334,13 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "15.6": {
+    "n6": {
         "name": "Olives",
         "portions": {
             "1 Medium olive": "3.00"
         }
     },
-    "16.1": {
+    "o1": {
         "name": "Butter/animal ghee",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1348,7 +1348,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "16.2": {
+    "o2": {
         "name": "Olive oil",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1356,7 +1356,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "16.3": {
+    "o3": {
         "name": "Vegetable ghee",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1364,7 +1364,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "16.4": {
+    "o4": {
         "name": "Vegetable oil (Sunflower oil, corn oil, canola oil)",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1372,7 +1372,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "16.5": {
+    "o5": {
         "name": "Cooking cream (as part of dishes)",
         "portions": {
             "A1 (Butter/ ghee/ oils/ Sauces)": "4.35",
@@ -1380,7 +1380,7 @@
             "A3 (Butter/ ghee/ oils/ Sauces)": "13.96"
         }
     },
-    "17.1": {
+    "p1": {
         "name": "Ketchup, Mustard, BBQ sauce",
         "portions": {
             "A1 (Sauces)": "4.35",
@@ -1388,13 +1388,13 @@
             "A3 (Sauces)": "13.96"
         }
     },
-    "17.2": {
+    "p2": {
         "name": "Salt shaker use (at the table)",
         "portions": {
             "1 salt shake": "1.00"
         }
     },
-    "17.3": {
+    "p3": {
         "name": "Pickles ",
         "portions": {
             "1 Medium cucumber": "50.00"
